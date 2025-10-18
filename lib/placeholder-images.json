@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "mehendi-1",
+      "description": "Woman in a vibrant lehenga.",
+      "imageUrl": "https://picsum.photos/seed/10/400/600",
+      "imageHint": "colorful lehenga"
+    },
+    {
+      "id": "mehendi-2",
+      "description": "Man in a bright kurta.",
+      "imageUrl": "https://picsum.photos/seed/11/400/600",
+      "imageHint": "bright kurta"
+    },
+    {
+      "id": "ceremony-1",
+      "description": "Woman in a traditional wedding saree.",
+      "imageUrl": "https://picsum.photos/seed/14/400/600",
+      "imageHint": "wedding saree"
+    },
+    {
+      "id": "ceremony-2",
+      "description": "Man in a formal sherwani.",
+      "imageUrl": "https://picsum.photos/seed/15/400/600",
+      "imageHint": "formal sherwani"
+    },
+    {
+        "id": "reception-1",
+        "description": "Woman in a chic cocktail dress.",
+        "imageUrl": "https://picsum.photos/seed/16/400/600",
+        "imageHint": "cocktail dress"
+    },
+    {
+        "id": "reception-2",
+        "description": "Man in a stylish suit.",
+        "imageUrl": "https://picsum.photos/seed/17/400/600",
+        "imageHint": "stylish suit"
+    }
+  ]
+}
